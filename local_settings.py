@@ -1,0 +1,3 @@
+
+SECRET_KEY = 'KEY'
+DEBUG = True 
